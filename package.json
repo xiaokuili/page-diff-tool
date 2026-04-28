@@ -1,0 +1,17 @@
+{
+  "name": "page-diff-tool",
+  "version": "1.0.0",
+  "description": "Capture live webpages, compare them against a clone, and generate scroll comparison videos.",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "capture": "node src/capture-page.js",
+    "compare": "node src/compare-pages.js",
+    "video": "node src/make-scroll-video.js"
+  },
+  "dependencies": {
+    "pixelmatch": "^7.1.0",
+    "playwright": "^1.59.1",
+    "pngjs": "^7.0.0"
+  }
+}
